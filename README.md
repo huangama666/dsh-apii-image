@@ -21,3 +21,7 @@ dsh web
 3. 异步提交会返回任务 ID。使用 `image_task` 查询任务。支持的 GPT Image 2.6 型号也可以按配置生成 GIF。文案和参考图将交给 APII 图像服务处理。
 
 [index.mjs](index.mjs) 注册 `apiiImage` 服务，[provider.mjs](provider.mjs) 实现服务请求，[client.js](client.js) 渲染对话中的图片结果。[APII 接口文档](https://ai.apii.cn/docs/gpt-image-2)。
+
+## 署名
+
+黄啊码负责此 Harness 插件的打包与维护，微信号为 `ama-huangama`。
