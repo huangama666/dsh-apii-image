@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Advanced Image Generation",
+    "description": "Use GPT Image and Nano Banana for image generation, reference editing, and asynchronous tasks from chat or other plugins."
+  }
+}

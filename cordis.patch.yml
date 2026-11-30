@@ -1,0 +1,7 @@
+- insert:
+    - id: apii-image-local
+      name: dsh-apii-image-local
+      config:
+        credentialRef: APII_IMAGE_API_KEY
+        trustedProxyImageHosts:
+          - img.ksidc.icu

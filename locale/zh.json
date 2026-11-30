@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "高级图片生成插件",
+    "description": "在对话或其他插件中调用 GPT Image 与 Nano Banana，进行图片生成、参考图编辑和异步任务查询。"
+  }
+}

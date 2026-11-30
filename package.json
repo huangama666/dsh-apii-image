@@ -1,0 +1,37 @@
+{
+  "name": "dsh-apii-image-local",
+  "version": "0.1.4",
+  "private": true,
+  "type": "module",
+  "description": "APII GPT Image and Nano Banana generation, editing and reusable image services for DeepSeek Harness.",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-tool"
+      ]
+    }
+  },
+  "files": [
+    "README.md",
+    "client.js",
+    "cordis.patch.yml",
+    "download.mjs",
+    "index.mjs",
+    "locale/en.json",
+    "locale/zh.json",
+    "provider.mjs",
+    "tools.mjs"
+  ]
+}
